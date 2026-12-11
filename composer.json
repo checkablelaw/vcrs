@@ -1,0 +1,11 @@
+{
+    "name": "checkablelaw/vcrs",
+    "description": "The Verified Claimant Register Standard: the text, the annexes, the schemas, the test vectors and the templates.",
+    "license": "CC-BY-4.0",
+    "homepage": "https://vcrs.org",
+    "support": {
+        "issues": "https://github.com/checkablelaw/vcrs/issues",
+        "source": "https://github.com/checkablelaw/vcrs",
+        "docs": "https://vcrs.org"
+    }
+}

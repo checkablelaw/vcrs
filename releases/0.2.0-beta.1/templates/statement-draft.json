@@ -1,0 +1,65 @@
+{
+    "vcrs": "0.2.0-beta.1",
+    "annex": "nl",
+    "level": "verified",
+    "draft": true,
+    "representative": "Stichting Voorbeeldclaim",
+    "action": {
+        "title": "Software that was sold and never delivered",
+        "defendants": [
+            "Example Motors B.V."
+        ],
+        "directive": true
+    },
+    "operator": "Stichting Voorbeeldclaim",
+    "reference_date": "2026-10-12",
+    "denominator": {
+        "low": 21000,
+        "high": 26000,
+        "source": "RDW open data, registrations of the models concerned, times the take rate of package X in the defendant's annual report",
+        "as_of": "2026-09-01"
+    },
+    "claims": {
+        "low": 31500000,
+        "high": 39000000,
+        "currency": "EUR",
+        "method": "The price of package X, €1 500 per car, times the denominator"
+    },
+    "counts": {
+        "A": 1,
+        "B": 2,
+        "C": 2,
+        "D": 2,
+        "inactive": 1
+    },
+    "coverage": {
+        "A": {
+            "records": 1,
+            "low": 0.0038,
+            "high": 0.0048
+        },
+        "B": {
+            "records": 3,
+            "low": 0.0115,
+            "high": 0.0143
+        },
+        "C": {
+            "records": 5,
+            "low": 0.0192,
+            "high": 0.0238
+        }
+    },
+    "membership_not_established": 0,
+    "snapshot": {
+        "root": "sha256:5d1da910ba01ac0d5325373a4dc0cec0f44c3fbcc885858966e988a411c337b9",
+        "manifest": "sha256:15e09d91a796bebc05b795ee5b862632c12b34e87b295729d6f9798b4c91b28a",
+        "records": 8,
+        "anchor": {
+            "method": "opentimestamps",
+            "reference": "snapshots/2026-10-12.ots",
+            "on": "2026-10-12"
+        }
+    },
+    "auditor": null,
+    "issued_on": "2026-10-13"
+}
