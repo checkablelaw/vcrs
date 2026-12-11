@@ -66,7 +66,7 @@ The core's residence rule (4.6) follows the Representative Actions Directive, so
 
 Two checkers grade an export by VCRS's rules and check its manifest and proofs, and either one is enough. Neither needs the other, and neither needs Steddle.
 
-- [VCRS for PHP](https://github.com/checkablelaw/vcrs-php) (`checkablelaw/vcrs-php`), the PHP validator: `vendor/bin/vcrs check`. It needs PHP 8.3 and Composer.
+- [VCRS for PHP](https://github.com/checkablelaw/vcrs-php) (`checkablelaw/vcrs-php`), the PHP validator: `vendor/bin/vcrs check`. It needs PHP 8.4 and Composer.
 - `check register` in [Checkable CLI](https://github.com/checkablelaw/checkable-cli): one binary, no PHP.
 
 They were written apart, and they print the same lines on the example register in `templates/`. If they disagree, open an issue: a disagreement is a bug in one of them or a gap in the text.
