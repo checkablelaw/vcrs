@@ -4,13 +4,13 @@
 
 **Changed**
 - The repository moved to `checkablelaw` on 2026-12-11, and its git history starts there. The package is `checkablelaw/vcrs`. No normative change.
-- The README follows the form every Checkable Law README shares. Its new 'Check it' names the two checkers, VCRS for PHP and `check register`, either one enough, and 'Contributing' replaces 'Credits', whose names are in `CONTRIBUTORS.md`. No normative change.
-- The governance and the README's 'Licence' use the same words as VLRS's: the opening sentence, the order of the rules that hold the text to the law, 'test vectors', and CC BY 4.0 named in full. The README's banner has a light and a dark version, in place of `art/banner.png`, and `art/NOTICE.md` says who holds the names in it. No normative change.
+- The README follows the form every Checkable Law README shares. Its new 'Check it' checks the example register with `check register` and links to the guides at checkablelaw.org/docs, and 'Contributing' replaces 'Credits', whose names are in `CONTRIBUTORS.md`. No normative change.
+- The governance uses the same words as VLRS's: the opening sentence and the order of the rules that hold the text to the law. The README's header is `art/header.webp`, in place of `art/banner.png`, and `art/NOTICE.md` says who holds the names in it. No normative change.
 
 **Added**
 - `CONTRIBUTORS.md`, with the names the repository already credits, and a rule in the governance for adding one.
 - `SECURITY.md`, and a line in `CONTRIBUTING.md`, which point to the rules Checkable Law shares.
-- Links: the README to Seal, `check register` and VCRS for PHP, and a 'Part of Checkable Law' section the family shares; CONTRIBUTORS and GOVERNANCE to Steddle; `jurisdictions/nl.md` and `eu.md` to Bron, once each. `composer.json` has `support`. No normative change.
+- Links: the README to SEAL, Checkable CLI and VCRS for PHP, in a 'Part of Checkable Law' section the family shares; CONTRIBUTORS and GOVERNANCE to Steddle; `jurisdictions/nl.md` and `eu.md` to Bron, once each. `composer.json` has `support`. No normative change.
 
 ## [0.2.0-beta.1] - 2026-11-14
 

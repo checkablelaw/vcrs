@@ -1,13 +1,12 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="art/readme-banner-dark.png">
-  <img src="art/readme-banner-light.png" alt="VCRS: How a claimant register shows who stands behind the action. Every record graded by fixed rules, coverage measured against the class, and a count an auditor can check." width="1600">
-</picture>
+<img src="art/header.webp" width="840" alt="VCRS, the Verified Claimant Register Standard">
 
 # VCRS
 
 The Verified Claimant Register Standard: how a claimant register shows who stands behind a collective action.
 
 Drafted by [Steddle](https://steddle.com). VCRS is a draft for consultation and not legal advice. Read it at [vcrs.org](https://vcrs.org), where every section of the core has an address of its own.
+
+The latest release is 0.2.0-beta.1. This folder holds 0.2.0-beta.2, which is open for comment and changes until it is released. [The versions page](https://vcrs.org/versions) lists every release at its own address. To check a register, start with [the guide](https://checkablelaw.org/docs/checking-a-register).
 
 ## What it is
 
@@ -36,14 +35,23 @@ The register as a whole claims one level, which sets what it keeps and how the a
 
 The [self-assessment](checklist/self-assessment.md) is the same list as questions for the board.
 
-## Contents
+## Check it
 
-- [`core.md`](core.md): the core, the same in every jurisdiction
-- [`annexes/`](annexes): one annex per jurisdiction, as markdown and as JSON, and the [template](annexes/_template.md) a new one follows
-- [`schema/`](schema): the facts export, one record, and the conformance statement, in JSON Schema 2020-12
-- [`vectors/`](vectors): records with the grade they must get, its reasons and the record's fingerprint; any implementation in any language is checked against them. A fingerprint and a canonical form are [Seal](https://github.com/checkablelaw/seal)'s.
-- [`checklist/`](checklist), [`templates/`](templates): for a board applying it by hand
-- The example register, fictional, its timestamp included: its records ([`records.csv`](templates/records.csv)) and facts ([`register.json`](templates/register.json)), the same as one JSON export ([`export.json`](templates/export.json)), its manifest ([`manifest.json`](templates/manifest.json)), an inclusion proof that holds ([`proof.json`](templates/proof.json)) and one altered that does not ([`proof-altered.json`](templates/proof-altered.json)), a draft statement ([`statement-draft.json`](templates/statement-draft.json)), [its conformance statement](templates/conformance-statement-example.md), and every outcome a check must give ([`expected.json`](templates/expected.json))
+The standard comes with a fictional register. [Install Checkable CLI](https://checkablelaw.org/docs/installation), then check it:
+
+```sh
+git clone --depth 1 https://github.com/checkablelaw/vcrs
+check register vcrs/templates/register.json --records=vcrs/templates/records.csv
+```
+
+The report grades every record, measures the coverage and ends with:
+
+```text
+Export conditions met for: Verified
+The auditor's check, regeneration before each hearing and the representative's control are for the statement to attest.
+```
+
+The first line covers what a program can read from the export. An auditor and the representative's board establish whether the register meets a level. [Checking a register](https://checkablelaw.org/docs/checking-a-register) explains the report. From PHP, use [VCRS for PHP](https://checkablelaw.org/docs/vcrs-for-php).
 
 ## Jurisdictions
 
@@ -62,49 +70,35 @@ The [self-assessment](checklist/self-assessment.md) is the same list as question
 
 The core's residence rule (4.6) follows the Representative Actions Directive, so it holds in every member state.
 
-## Check it
-
-Two checkers grade an export by VCRS's rules and check its manifest and proofs, and either one is enough. Neither needs the other, and neither needs Steddle.
-
-- [VCRS for PHP](https://github.com/checkablelaw/vcrs-php) (`checkablelaw/vcrs-php`), the PHP validator: `vendor/bin/vcrs check`. It needs PHP 8.4 and Composer.
-- `check register` in [Checkable CLI](https://github.com/checkablelaw/checkable-cli): one binary, no PHP.
-
-They were written apart, and they print the same lines on the example register in `templates/`. If they disagree, open an issue: a disagreement is a bug in one of them or a gap in the text.
-
-| What it checks | VCRS for PHP | Checkable CLI |
-|---|---|---|
-| The example register against every outcome it must give | `vendor/bin/vcrs check register.json --records=records.csv --expect=expected.json` | `check register register.json --records=records.csv --expect=expected.json` |
-| Your register's facts export | `vendor/bin/vcrs check register.json --records=records.csv` | `check register register.json --records=records.csv` |
-
-Neither is needed to conform: [the vectors](vectors) say what any implementation must answer, in any language.
-
 ## Citing
 
 'VCRS 0.2.0-beta.2, core and Annex NL, <https://vcrs.org/v/0.2.0-beta.2>'. A released version stays unchanged at its own address, as core section 13 sets out.
 
-## Changelog
+## Contents
 
-See [the changelog](CHANGELOG.md).
+- [`core.md`](core.md), [`annexes/`](annexes): the text
+- [`schema/`](schema), [`vectors/`](vectors): the JSON Schemas, and the records with the grade each must get
+- [`templates/`](templates), [`checklist/`](checklist): the forms, the example register and the self-assessment
+- [`CHANGELOG.md`](CHANGELOG.md): what changed per version
 
 ## Contributing
 
-[CONTRIBUTING.md](CONTRIBUTING.md) says how to comment and propose a change, [SECURITY.md](SECURITY.md) how to report a vulnerability, [CONTRIBUTORS.md](CONTRIBUTORS.md) who has worked on it, and [GOVERNANCE.md](GOVERNANCE.md) who writes it and how versions change.
+[The contributing guide](CONTRIBUTING.md) says how to comment and propose a change, and [the governance](GOVERNANCE.md) who writes the text and how versions change. [These people](CONTRIBUTORS.md) have worked on it.
 
-## Part of Checkable Law
+## Security
 
-[Checkable Law](https://checkablelaw.org) publishes open standards and tools for legal claims that anyone can check: each standard publishes its text and its test vectors, so anyone can run the check again.
-
-Standards:
-
-- [VCRS](https://vcrs.org) (this repository): how a claimant register shows who stands behind a collective action. Source: [checkablelaw/vcrs](https://github.com/checkablelaw/vcrs).
-- [VLRS](https://vlrs.org): checkable citations of law, and references resolved against a date. Source: [checkablelaw/vlrs](https://github.com/checkablelaw/vlrs).
-- [Seal](https://github.com/checkablelaw/seal): the fingerprint, canonical JSON and statement that VCRS and VLRS rest on.
-
-Tools:
-
-- [Checkable CLI](https://github.com/checkablelaw/checkable-cli): `check`, one binary that checks law against VLRS, registers against VCRS and seals against Seal.
-- [VCRS for PHP](https://github.com/checkablelaw/vcrs-php): the PHP validator for VCRS.
+Report a vulnerability privately, as [the security policy](SECURITY.md) says. Never put a real register in an issue.
 
 ## Licence
 
-The text, the schemas and the test vectors are under the Creative Commons Attribution 4.0 International licence (CC BY 4.0). See [the licence](LICENSE.txt). So are the templates and the checklist.
+The text, the schemas, the test vectors, the templates and the checklist are under CC BY 4.0. See [the licence](LICENSE.txt). [A separate notice](art/NOTICE.md) covers the names in `art`.
+
+## Part of Checkable Law
+
+Two tools check a register against VCRS, and SEAL defines the fingerprints it uses:
+
+<a href="https://github.com/checkablelaw/cli"><picture><source media="(prefers-color-scheme: dark)" srcset="art/wordmark-cli-dark.png"><img src="art/wordmark-cli-light.png" height="50" alt="Checkable CLI"></picture></a>
+<a href="https://github.com/checkablelaw/vcrs-php"><picture><source media="(prefers-color-scheme: dark)" srcset="art/wordmark-vcrs-php-dark.png"><img src="art/wordmark-vcrs-php-light.png" height="50" alt="VCRS for PHP"></picture></a>
+<a href="https://github.com/checkablelaw/seal"><picture><source media="(prefers-color-scheme: dark)" srcset="art/wordmark-seal-dark.png"><img src="art/wordmark-seal-light.png" height="50" alt="SEAL"></picture></a>
+
+[Read the guides](https://checkablelaw.org/docs) or see [all standards and tools](https://github.com/checkablelaw).
