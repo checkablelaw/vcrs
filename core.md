@@ -317,4 +317,4 @@ An annex follows `annexes/_template.md`: who may bring an action; who is bound a
 
 ## 13. Citing this standard
 
-Cite the version, the core and the annex, with the version's own address: 'VCRS 0.2.0-beta.2, core and Annex NL, <https://vcrs.org/v/0.2.0-beta.2>'. A released version stays unchanged at that address, so a filing cites a text that does not change. A section is cited by its number after the address: https://vcrs.org/v/0.2.0-beta.2#4.6.
+Cite the version, the core and the annex, with the version's own address: 'VCRS 0.2.0-beta.2, core and Annex NL', followed by that address. A released version stays unchanged at that address, so a filing cites a text that does not change. A section is cited by its number after the address, as in '#4.6'.
