@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 **Changed**
+- The standard's address is `https://checkablelaw.org/standards/vcrs`: the citation and the addresses in core 13, each schema's `$id` and `composer.json`. Released versions keep the addresses they were released under. No normative change.
 - The repository moved to `checkablelaw` on 2026-12-11, and its git history starts there. The package is `checkablelaw/vcrs`. No normative change.
 - The README follows the form every Checkable Law README shares. Its new 'Check it' checks the example register with `check register` and links to the guides at checkablelaw.org/docs, and 'Contributing' replaces 'Credits', whose names are in `CONTRIBUTORS.md`. No normative change.
 - The governance uses the same words as VLRS's: the opening sentence and the order of the rules that hold the text to the law. The README's header is `.github/assets/header.webp`, in place of `art/banner.png`, and `.github/assets/NOTICE.md` says who holds the names in it. No normative change.

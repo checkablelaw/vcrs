@@ -29,7 +29,7 @@ The standard's folder, this repository outside `releases/` and `jurisdictions/`,
 - is an agent file (`CLAUDE.md`, `AGENTS.md`, a hidden folder);
 - is a sentence in the first person. The self-assessment's 'Do we' questions are the board's voice and stay.
 
-The site's `tests/Unit/StandardFolderTest.php`, in the repository that serves vcrs.org, fails on an agent file, a hidden file or a link out of the folder. The names and the first person are for the reviewer: a Dutch quote holds the word 'bron', and an English judgment says 'we'.
+The site's `tests/Unit/StandardFolderTest.php`, in the repository that serves checkablelaw.org/standards/vcrs, fails on an agent file, a hidden file or a link out of the folder. The names and the first person are for the reviewer: a Dutch quote holds the word 'bron', and an English judgment says 'we'.
 
 ## Versions
 
@@ -44,7 +44,7 @@ Versions follow Semantic Versioning, as `GOVERNANCE.md` states, and an export na
 7. `CHANGELOG.md`: `## [Unreleased]` becomes `## [{version}] - YYYY-MM-DD`, the day `/versions` gives the release.
 8. `php artisan vcrs:release {version}`, once the folder names the version: it copies the folder into `releases/{version}/`, which goes in the same commit. It refuses a version the folder doesn't name, one `CHANGELOG.md` doesn't date, and one that is released already.
 
-`tests/VersionTest.php` in `checkablelaw/vcrs-php` fails until every 'VCRS x.y.z' and every `vcrs.org/v/x.y.z` in the folder except in `README.md`, which must cite the latest release or the folder's version, every schema `$id` and `const` and the example register name the constant's version. `GOVERNANCE.md` names `0.1.0-beta.1` as an example of a pre-release and stays.
+`tests/VersionTest.php` in `checkablelaw/vcrs-php` fails until every 'VCRS x.y.z' and every `checkablelaw.org/standards/vcrs/v/x.y.z` in the folder except in `README.md`, which must cite the latest release or the folder's version, every schema `$id` and `const` and the example register name the constant's version. `GOVERNANCE.md` names `0.1.0-beta.1` as an example of a pre-release and stays.
 
 A released version never changes: `releases/{version}/` is never edited, and the site serves it at `/v/{version}`, its annexes at `/v/{version}/annexes/{code}`, its vectors at `/v/{version}/vectors/{set}/{name}.json` and its schemas at the address their `$id` names. The site outside `/draft` serves the latest release, its core at `/core` byte for byte the text at its `/v/{version}`, and the standard's folder, the next version as it stands, answers only under `/draft`, at the same paths, kept out of search, the sitemap and the llms files; before the first release the root serves the folder. Until the first change after a release the folder is that release, so the site offers no draft: `/draft` redirects (302) to the root. Until a version is released, its schemas answer at their `$id` from the standard's folder, and its addresses under `/v/` redirect (302) to the `/draft` page they will freeze. The tag `v{version}` is set on Mischa's word, after the lawyer review of every annex the release carries; it is set on `checkablelaw/vcrs` and on `checkablelaw/vcrs-php`, which requires the standard at its own version.
 
