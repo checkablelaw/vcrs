@@ -7,5 +7,8 @@
         "issues": "https://github.com/checkablelaw/vcrs/issues",
         "source": "https://github.com/checkablelaw/vcrs",
         "docs": "https://checkablelaw.org/standards/vcrs"
+    },
+    "provide": {
+        "checkablelaw/vcrs-schemas": "2.0.0"
     }
 }

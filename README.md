@@ -4,9 +4,9 @@
 
 The Verified Claimant Register Standard: how a claimant register shows who stands behind a collective action.
 
-Drafted by [Steddle](https://steddle.com). VCRS is a draft for consultation and not legal advice. Read it at [vcrs.org](https://vcrs.org), where every section of the core has an address of its own.
+Drafted by [Steddle](https://steddle.com). VCRS is a draft for consultation and not legal advice. Read it at [checkablelaw.org/standards/vcrs](https://checkablelaw.org/standards/vcrs), where every section of the core has an address of its own.
 
-The latest release is 0.2.0-beta.1. This folder holds 0.2.0-beta.2, which is open for comment and changes until it is released. [The versions page](https://vcrs.org/versions) lists every release at its own address. To check a register, start with [the guide](https://checkablelaw.org/docs/checking-a-register).
+The latest release is 0.2.0-beta.1. This folder holds 0.2.0-beta.2, which is open for comment and changes until it is released. [The versions page](https://checkablelaw.org/standards/vcrs/versions) lists every release at its own address. To check a register, start with [the guide](https://checkablelaw.org/docs/checking-a-register).
 
 ## What it is
 
@@ -51,7 +51,7 @@ Export conditions met for: Verified
 The auditor's check, regeneration before each hearing and the representative's control are for the statement to attest.
 ```
 
-The first line covers what a program can read from the export. An auditor and the representative's board establish whether the register meets a level. [Checking a register](https://checkablelaw.org/docs/checking-a-register) explains the report. From PHP, use [VCRS for PHP](https://checkablelaw.org/docs/vcrs-for-php).
+The first line covers what a program can read from the export. An auditor and the representative's board establish whether the register meets a level. [Checking a register](https://checkablelaw.org/docs/checking-a-register) explains the report. From PHP, use [VCRS for PHP](https://checkablelaw.org/docs/vcrs-php).
 
 ## Jurisdictions
 
@@ -72,7 +72,7 @@ The core's residence rule (4.6) follows the Representative Actions Directive, so
 
 ## Citing
 
-'VCRS 0.2.0-beta.1, core and Annex NL, <https://vcrs.org/v/0.2.0-beta.1>'. A released version stays unchanged at its own address, as core section 13 sets out.
+'VCRS 0.2.0-beta.1, core and Annex NL, <https://checkablelaw.org/standards/vcrs/v/0.2.0-beta.1>'. A released version stays unchanged at its own address, as core section 13 sets out.
 
 ## Contents
 
