@@ -317,6 +317,8 @@ An annex follows `annexes/_template.md`: who may bring an action; who is bound a
 
 ## 13. Citing this standard
 
-Cite the version, the core and the annex, with the version's own address: 'VCRS 0.2.0-beta.2, core and Annex NL, <https://checkablelaw.org/standards/vcrs/v/0.2.0-beta.2>'. A released version stays unchanged at that address, so a filing cites a text that does not change. A section is cited by its number after the address: https://checkablelaw.org/standards/vcrs/v/0.2.0-beta.2#4.6.
+Cite the version, the core and the annex, with the version's own address. A version gets that address when it is released: `https://checkablelaw.org/standards/vcrs/v/` followed by its number. A released version stays unchanged there, so a filing cites a text that does not change. A section is cited by its number after the address.
+
+This version is a draft. It is not released, its text can change, and it has no address of its own yet. Until its release, name it as a draft and link to the draft: 'VCRS 0.2.0-beta.2, draft, core and Annex NL, <https://checkablelaw.org/standards/vcrs/draft/core>'. Section 4.6 of the draft is at https://checkablelaw.org/standards/vcrs/draft/core#4.6.
 
 Versions 0.1.0-beta.3 to 0.2.0-beta.1 were released with addresses on vcrs.org, and their files name them, their schemas' `$id` among them. Those files stay as released. Their vcrs.org addresses record where each version was first published. From the switch to checkablelaw.org, vcrs.org serves no VCRS page and redirects nothing, so a citation or a program that names a vcrs.org address can stop working. From then on, cite a released version at `https://checkablelaw.org/standards/vcrs/v/` followed by its number, and read its schemas from that version's own files.

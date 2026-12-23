@@ -4,6 +4,7 @@
 
 **Changed**
 - The standard's address is `https://checkablelaw.org/standards/vcrs`: the citation and the addresses in core 13, each schema's `$id`, the README and `composer.json`. The files of released versions stay as released, vcrs.org addresses included. From the switch to checkablelaw.org, vcrs.org serves no VCRS page and redirects nothing, so a citation or a program that names a vcrs.org address can stop working. No normative change.
+- Core 13 names this version as a draft and links to it at `https://checkablelaw.org/standards/vcrs/draft/core`. A version gets its own address when it is released. No normative change.
 - `composer.json` provides `checkablelaw/vcrs-schemas` 2.0.0, which stands for the address the schemas name. A validator that reads them there requires it, so Composer refuses to pair that validator with an earlier copy of the standard.
 - The repository moved to `checkablelaw` on 2026-12-11, and its git history starts there. The package is `checkablelaw/vcrs`. No normative change.
 - The README follows the form every Checkable Law README shares. Its new 'Check it' checks the example register with `check register` and links to the guides at checkablelaw.org/docs, and 'Contributing' replaces 'Credits', whose names are in `CONTRIBUTORS.md`. No normative change.

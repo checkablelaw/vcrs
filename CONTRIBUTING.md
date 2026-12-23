@@ -36,7 +36,7 @@ The site's `tests/Unit/StandardFolderTest.php`, in the repository that serves ch
 Versions follow Semantic Versioning, as `GOVERNANCE.md` states, and an export names the exact version it was produced under. `Steddle\Vcrs\Vcrs::VERSION` is the version in code: the validator, `bin/vcrs`, `Statement`, `Report` and the site read it. A release bumps, in one commit:
 
 1. `src/Vcrs.php` in `checkablelaw/vcrs-php`.
-2. `core.md`: the line under its title, and the citation and the addresses in section 13.
+2. `core.md`: the line under its title, and the citation and the addresses in section 13. While the version is a draft, section 13 says so and links to `/draft/core`. In the commit that releases it, the citation and the section link take the version's own `/v/{version}` address and the paragraph on the draft goes.
 3. Every annex and `annexes/_template.md`: the line under the title.
 4. Each schema in `schema/`: its `$id`, its description, and in `export` and `conformance` the `const` of `vcrs`.
 5. `templates/register.json` (`vcrs`), `templates/conformance-statement.md` (the line under its title) and `templates/conformance-statement-example.md` (the line under its title), then `php artisan vcrs:example`, which seals the example register under the new version and writes the files made from it.
