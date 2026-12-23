@@ -10,5 +10,11 @@
     },
     "provide": {
         "checkablelaw/vcrs-schemas": "2.0.0"
-    }
+    },
+    "conflict": {
+        "checkablelaw/vcrs-php": "dev-main"
+    },
+    "non-feature-branches": [
+        "draft-.*"
+    ]
 }
