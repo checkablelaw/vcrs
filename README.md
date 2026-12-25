@@ -91,7 +91,7 @@ Report a vulnerability privately, as [the security policy](SECURITY.md) says. Ne
 
 ## Licence
 
-The text, the schemas, the test vectors, the templates and the checklist are under CC BY 4.0. See [the licence](LICENSE.txt). [A separate notice](.github/assets/NOTICE.md) covers the names in `.github/assets`.
+The text, the schemas, the test vectors, the templates and the checklist are under CC BY 4.0. See [the licence](LICENSE.txt). The commands in this README's code blocks are under [the Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). [A separate notice](.github/assets/NOTICE.md) covers the names in `.github/assets`.
 
 ## Part of Checkable Law
 
