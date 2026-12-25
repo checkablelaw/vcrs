@@ -1,6 +1,6 @@
 # Austria: admissibility and the claimant register
 
-Read on 2026-10-19; OGH 4 Ob 144/24s read again on 2026-10-21. Primary sources unless marked SECONDARY. Quotations are verbatim from the source, except that a dash in the source is rendered as a spaced hyphen ( - ); everything outside quotation marks follows the house style.
+Read on 2026-10-19; OGH 4 Ob 144/24s read again on 2026-10-21, RL-BA 2015 § 47 on 2026-12-23. Primary sources unless marked SECONDARY. Quotations are verbatim from the source, except that a dash in the source is rendered as a spaced hyphen ( - ); everything outside quotation marks follows the house style.
 
 ## 1. In one paragraph
 
@@ -20,7 +20,7 @@ In Austria the register is the pleading. A Qualifizierte Einrichtung (QE) can fi
 | Rechtsanwaltsordnung § 8 (Anwaltsvorbehalt) | Gesetzesnummer 10001673 | https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001673&Paragraf=8 | 01.07.2008 | BGBl. I Nr. 68/2008 |
 | ABGB § 879(2) Z 2 (quota litis) | Gesetzesnummer 10001622 | https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=879 | 01.07.1992 | BGBl. Nr. 275/1992 |
 | GewO 1994 § 118 (Inkassoinstitute) | Gesetzesnummer 10007517 | https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007517&Paragraf=118 | 01.08.2002 | BGBl. I Nr. 111/2002 |
-| Richtlinien für die Ausübung des Rechtsanwaltsberufes (RL-BA 2015) § 47 | ÖRAK | https://www.oerak.at/fileadmin/user_upload/Gesetzestexte/RL-BA/RL-BA_2015_16092025.pdf | idF Beschluss Nr. 1/2025 (kundgemacht 15.09.2025) | |
+| Richtlinien für die Ausübung des Rechtsanwaltsberufes (RL-BA 2015) § 47 | ÖRAK | https://www.oerak.at/fileadmin/user_upload/Gesetzestexte/RL-BA/RL-BA_2015_22092026.pdf | idF Beschluss Nr. 1/2026 (kundgemacht 21.09.2026) | |
 
 ## 3. Who may bring the action
 
@@ -341,7 +341,7 @@ The statutory texts: § 8(2) RAO: "Die Befugnis zur umfassenden berufsmäßigen 
 18. https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001673&Paragraf=8, RAO § 8, RIS, read 2026-10-19, PRIMARY.
 19. https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=879, ABGB § 879, RIS, read 2026-10-19, PRIMARY.
 20. https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007517&Paragraf=118, GewO 1994 § 118, RIS, read 2026-10-19, PRIMARY.
-21. https://www.oerak.at/fileadmin/user_upload/Gesetzestexte/RL-BA/RL-BA_2015_16092025.pdf, RL-BA 2015 idF Beschluss Nr. 1/2025 (kundgemacht 15.09.2025), Österreichischer Rechtsanwaltskammertag, read 2026-10-19, PRIMARY.
+21. https://www.oerak.at/fileadmin/user_upload/Gesetzestexte/RL-BA/RL-BA_2015_22092026.pdf, RL-BA 2015 idF Beschluss Nr. 1/2026 (kundgemacht 21.09.2026), Österreichischer Rechtsanwaltskammertag, read 2026-12-23, PRIMARY. The edition read on 2026-10-19, idF Beschluss Nr. 1/2025 (kundgemacht 15.09.2025), is no longer at its address; its § 47 has the same text.
 22. https://justiz.gv.at/justiz/justizbehoerden/bundeskartellanwalt.36c.de.html, Bundeskartellanwalt, Bundesministerium für Justiz, read 2026-10-19, PRIMARY.
 23. https://www.justiz.gv.at/file/8ab4a8a422985de30122a92c3e89637f.de.0/aktuelles%20verzeichnis%20der%20qualifizierten%20einrichtungen%20(stand%2010.7.2026).pdf?forcedownload=true, Veröffentlichung aller Qualifizierten Einrichtungen nach § 12 Abs. 2 QEG, Stand 10.7.2026, Bundeskartellanwalt, read 2026-10-19, PRIMARY.
 24. https://www.justiz.gv.at/file/8ab4a8a422985de30122a92c3e89637f.de.0/t%C3%A4tigkeitsbericht_bkanw_2024.pdf?forcedownload=true, Tätigkeitsbericht 2024 (section 7), Bundeskartellanwalt, read 2026-10-19, PRIMARY.
